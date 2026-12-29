@@ -1,0 +1,6 @@
+.DS_Store
+*.vcd
+*.out
+*.vvp
+BasicGates/*_test
+Artithmetic/tb_ripple
