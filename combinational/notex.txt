@@ -1,0 +1,6 @@
+In the process of design digital circui usign HDL:
+for combinational circuit building blocks :
+    using simple assignment statements, which involve logic or arithmetic expressions 
+    selected assignmen statements 
+    conditions assignments statements
+in the contecnt of verilo it can mena using always blocks

@@ -11,6 +11,9 @@ module top_module (
     input  wire sel,//select line if the mu
     output reg  out
 );
+//beha
+//always block to implement the multiplexer behavior
+//always vs assign: always block is used to describe the behavior of the circuit, while assign statement is used to describe the combinational logic.
     always @(*) begin
         //when sel is 0, out will be equal to a; when sel is 1, out will be equal to b.
         if (sel == 1'b0)
@@ -18,4 +21,6 @@ module top_module (
         else
             out = b;
     end
+    // or assign out = (select)?b:a;
+	// Mux expressed as AND and OR:assign out = (a & ~sel) | (b & sel);
 endmodule
